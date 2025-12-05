@@ -1,0 +1,39 @@
+# --- Dependencies (Thư viện) ---
+# Bỏ qua thư mục chứa code thư viện tải về (rất nặng)
+node_modules/
+backend/node_modules/
+
+# --- Database Data (QUAN TRỌNG) ---
+# Bỏ qua dữ liệu database mongo
+backend/mongodbdata/
+
+# --- Production & Build ---
+/build
+/dist
+
+# --- Environment Variables (Bảo mật) ---
+# Bỏ qua các file chứa mật khẩu, key API
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Logs (File nhật ký lỗi) ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# --- OS Generated Files (File rác hệ điều hành) ---
+.DS_Store
+Thumbs.db
+
+# --- Editor/IDE directories (File cấu hình editor) ---
+.vscode/
+.idea/
